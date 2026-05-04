@@ -1,0 +1,12 @@
+
+out/
+*.class
+.idea/
+*.iml
+*.xml
+/shelf/
+/.idea/workspace.xml
+/httpRequests/
+/queries/
+/dataSources/
+/dataSources.local.xml
