@@ -18,8 +18,9 @@ public class Main {
             System.out.println("2. Add Part-Time Employee");
             System.out.println("3. Display All Employees");
             System.out.println("4. Generate Pay Slip (by ID)");
-            System.out.println("5. Show Total Company Payroll");
-            System.out.println("6. Exit");
+            System.out.println("5. Generate Pay Slip (by Name)");
+            System.out.println("6. Show Total Company Payroll");
+            System.out.println("7. Exit");
             System.out.print("Choice: ");
 
             int choice = scanner.nextInt();
@@ -71,11 +72,19 @@ public class Main {
                         system.generatePaySlip(searchId);
                         break;
 
+
                     case 5:
-                        System.out.println("Total Payroll: $" + system.calculateTotalPayroll());
+                        System.out.print("Enter Employee Name to generate slip: ");
+                        String searchName = scanner.nextLine();
+                        // This calls the overloaded method: generatePaySlip(String name)
+                        system.generatePaySlip(searchName);
                         break;
 
                     case 6:
+                        System.out.println("Total Payroll: $" + system.calculateTotalPayroll());
+                        break;
+
+                    case 7:
                         running = false;
                         System.out.println("Exiting system. Goodbye!");
                         break;
